@@ -1,0 +1,7 @@
+pandas
+matplotlib
+seaborn
+scikit-learn==1.6.1
+joblib
+streamlit
+imbalanced-learn  # kalo pakai SMOTE wajib instal ini

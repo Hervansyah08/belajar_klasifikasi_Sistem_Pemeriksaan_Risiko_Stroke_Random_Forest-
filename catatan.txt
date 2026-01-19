@@ -1,0 +1,4 @@
+Algoritma Random Forest
+visualisasi data : matplotlib, seaborn
+preprocessing :  OneHotEncoder, StandardScaler untuk (SMOTE)
+Simpan model : joblib
